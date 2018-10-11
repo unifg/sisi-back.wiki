@@ -1,7 +1,7 @@
 ## User
 
 ### Create User Mobile
-    url: http://104.131.99.239:5050/api/mobile/users
+    url: http://104.131.99.239:5050/api/users
     method: POST
     header: 
         bearer: Content-Type:application/json
